@@ -1,0 +1,6 @@
+{
+  "name": "MOHAMMED EL ARABY",
+  "description": "منصة إدارة وعرض وبيع مشاريع البوتات والبرمجيات — بوتات واتساب احترافية، بيئة تطوير متكاملة، ونظام حسابات ومدفوعات آمن.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
